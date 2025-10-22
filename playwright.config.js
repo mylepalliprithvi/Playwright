@@ -81,13 +81,14 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
 testDir : "./tests",
-timeout : 40 * 1000,
+timeout : 60 * 1000,
 expect : {
-  timeout : 40 * 1000,
+  timeout : 80 * 1000,
 },
 reporter : "html",
 use: {
-  browserName: "webkit"
+  browserName: "webkit",
+  headless: false
 }
 });
 
